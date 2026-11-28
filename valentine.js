@@ -102,8 +102,7 @@ if (surpriseBtn) {
         openVideoPopup();
 
         this.textContent = 'ฉันรักเธอมาก ❤️';
-        this.disabled = true;
-        this.style.opacity = '0.8';
+
 
         if (music && music.paused) {
             music.play().then(() => {
